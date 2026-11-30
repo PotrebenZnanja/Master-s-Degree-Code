@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Analysis</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/analysis.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="title">
+    <span class="serif">Study Analysis</span>
+    <span class="subtitle">Filter and sort the unified-document corpus</span>
+    <details class="page-nav">
+      <summary>Views</summary>
+      <nav class="page-nav-menu">
+        <a href="/">Similarity explorer</a>
+        <a href="/analysis" aria-current="page">Study analysis</a>
+        <a href="/testing">Testing mode</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<div class="analysis-main">
+  <div class="table-toolbar">
+    <span class="count" id="count">Loading…</span>
+    <div class="toolbar-right">
+      <label class="page-size-wrap">rows
+        <select id="page-size" aria-label="rows per page"></select>
+      </label>
+      <div class="pager">
+        <button type="button" id="prev" class="pager-btn">‹ Prev</button>
+        <span id="page-info" class="page-info"></span>
+        <button type="button" id="next" class="pager-btn">Next ›</button>
+      </div>
+      <button type="button" class="reset-filters" id="reset-filters">Reset filters</button>
+    </div>
+  </div>
+
+  <table class="study-table">
+    <thead>
+      <tr>
+        <th data-sort="display_id">
+          <button type="button" class="col-head" data-col="display_id">
+            Study id <span class="arrow"></span>
+          </button>
+          <div class="col-filter">
+            <div class="range-inputs">
+              from <input class="range-in" type="number" min="0" step="1" id="id-min" aria-label="minimum study id">
+              to <input class="range-in" type="number" min="0" step="1" id="id-max" aria-label="maximum study id">
+            </div>
+          </div>
+        </th>
+
+        <th class="num" data-sort="move_count">
+          <button type="button" class="col-head" data-col="move_count">
+            Number of moves <span class="arrow"></span>
+          </button>
+          <div class="col-filter">
+            <div class="range-inputs">
+              from <input class="range-in" type="number" min="0" step="1" id="moves-min" aria-label="minimum moves">
+              to <input class="range-in" type="number" min="0" step="1" id="moves-max" aria-label="maximum moves">
+            </div>
+          </div>
+        </th>
+
+        <th class="num" data-sort="material_count">
+          <button type="button" class="col-head" data-col="material_count">
+            Material count <span class="arrow"></span>
+          </button>
+          <div class="col-filter">
+            <div class="range-inputs">
+              from <input class="range-in" type="number" min="0" step="1" id="material-min" aria-label="minimum material">
+              to <input class="range-in" type="number" min="0" step="1" id="material-max" aria-label="maximum material">
+            </div>
+          </div>
+        </th>
+
+        <th class="num" data-sort="variation_count">
+          <button type="button" class="col-head" data-col="variation_count">
+            Number of variations <span class="arrow"></span>
+          </button>
+          <div class="col-filter">
+            <div class="range-inputs">
+              from <input class="range-in" type="number" min="0" step="1" id="variations-min" aria-label="minimum variations">
+              to <input class="range-in" type="number" min="0" step="1" id="variations-max" aria-label="maximum variations">
+            </div>
+          </div>
+        </th>
+
+        <th data-sort="theme_count">
+          <button type="button" class="col-head" data-col="theme_count">
+            Themes <span class="arrow"></span>
+          </button>
+          <div class="col-filter">
+            <div class="theme-filter" id="theme-filter"></div>
+          </div>
+        </th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+</div>
+
+<script type="module" src="/analysis.js"></script>
+
+</body>
+</html>

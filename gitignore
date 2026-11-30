@@ -1,0 +1,22 @@
+# Licensed data: never commit the database or anything derived from it
+*.pgn
+*.pkl
+chess_index/
+cache/
+exports/
+izvozi/
+
+# measurement outputs (may contain study content)
+out/
+zaklenjena/
+
+# Python and editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+pylucene-venv/
+.vscode/
+.idea/
+*:Zone.Identifier

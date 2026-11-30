@@ -1,0 +1,238 @@
+/* ============================================================================
+   Study Analysis table — extends the tokens defined in style.css
+   ============================================================================ */
+
+.analysis-main {
+  /* The shared stylesheet lays <main> out as the explorer's two-column grid;
+     this page is a single full-width column instead. */
+  display: block;
+  padding: 24px 32px 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* toolbar above the table: live count + reset --------------------------- */
+.table-toolbar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.table-toolbar .count {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--ink);
+}
+.table-toolbar .count b { color: var(--accent); font-weight: 500; }
+.reset-filters {
+  background: var(--chip-bg);
+  border: 1px solid var(--rule-hi);
+  color: var(--muted);
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color 0.15s, border-color 0.15s;
+}
+.reset-filters:hover { color: var(--ink); border-color: var(--accent-dim); }
+.reset-filters:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* the table ------------------------------------------------------------- */
+.study-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.study-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule-hi);
+  vertical-align: top;
+  padding: 0 14px 12px;
+  text-align: left;
+}
+/* numeric columns read right-aligned so digits line up */
+.study-table th.num, .study-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* clickable header title (sorts) ---------------------------------------- */
+.col-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 0;
+  padding: 8px 0;
+  cursor: pointer;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.col-head:hover { color: var(--accent); }
+.col-head:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.col-head .arrow {
+  font-size: 11px;
+  color: var(--accent);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.col-head.sorted .arrow { opacity: 1; }
+
+/* per-column filter row inside the header ------------------------------- */
+.col-filter { margin-top: 6px; }
+.range-inputs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.range-inputs .range-in {
+  width: 56px;
+  background: var(--chip-bg);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 4px 6px;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 12px;
+  text-align: right;
+}
+.range-inputs .range-in:focus {
+  outline: none;
+  border-color: var(--accent-dim);
+}
+/* hide spinner clutter — the values are typed, not stepped */
+.range-in::-webkit-outer-spin-button,
+.range-in::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.range-in { -moz-appearance: textfield; appearance: textfield; }
+
+/* themes checkbox group ------------------------------------------------- */
+.theme-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  max-width: 320px;
+}
+.theme-filter label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+}
+.theme-filter input { accent-color: var(--accent); cursor: pointer; }
+.theme-filter label:hover { color: var(--ink); }
+
+/* body rows ------------------------------------------------------------- */
+.study-table tbody td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--rule);
+}
+.study-table tbody tr:hover td { background: rgba(212, 165, 116, 0.04); }
+.study-table .id-cell { font-family: var(--mono); color: var(--ink); }
+.study-table .num { font-family: var(--mono); color: var(--ink); }
+
+.themes-cell { line-height: 1.9; }
+.theme-chip {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.03em;
+  padding: 2px 7px;
+  margin-right: 5px;
+  border-radius: 3px;
+  background: var(--chip-bg);
+  border: 1px solid var(--chip-bord);
+  color: var(--accent);
+}
+.themes-cell .none { color: var(--muted); font-family: var(--sans); font-style: italic; }
+
+/* empty state ----------------------------------------------------------- */
+.empty-row td {
+  padding: 48px 14px;
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+  font-family: var(--serif);
+  font-size: 16px;
+}
+
+/* toolbar right cluster: rows-per-page + pager + reset ------------------ */
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.count .dim { color: var(--muted); }
+
+.page-size-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+#page-size {
+  background: var(--chip-bg);
+  border: 1px solid var(--rule-hi);
+  border-radius: 4px;
+  padding: 5px 8px;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+#page-size:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.pager {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.page-info {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+  min-width: 96px;
+  text-align: center;
+}
+.pager-btn {
+  background: var(--chip-bg);
+  border: 1px solid var(--rule-hi);
+  color: var(--ink);
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+.pager-btn:hover:not(:disabled) { color: var(--accent); border-color: var(--accent-dim); }
+.pager-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pager-btn:disabled { opacity: 0.35; cursor: default; }
+
+@media (max-width: 760px) {
+  .table-toolbar { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .toolbar-right { flex-wrap: wrap; gap: 12px; }
+}
+
+@media (max-width: 760px) {
+  .analysis-main { padding: 16px; }
+  .study-table { font-size: 12px; }
+  .theme-filter { max-width: 200px; }
+}

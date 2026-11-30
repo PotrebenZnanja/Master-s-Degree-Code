@@ -1,0 +1,19 @@
+# Python 3.11 or newer.
+# PyLucene 10.0.0 is NOT on PyPI: build it from source with JCC (needs Java 21+).
+# See https://lucene.apache.org/pylucene/install.html and the README.
+
+# application
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+
+# chess and features
+python-chess>=1.10
+
+# numbers and evaluation
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+
+# notebook (main.ipynb)
+jupyter>=1.0

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess Study Similarity</title>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Display: a distinctive contemporary serif. Body: humanist sans. Mono: classic. -->
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/chessground@9.2.1/assets/chessground.base.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/chessground@9.2.1/assets/chessground.brown.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/chessground@9.2.1/assets/chessground.cburnett.css">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    /* Expert marks: colour the border of whatever is marked, in the grid and
+       in the enlarged focus view. paintCardMark() toggles these classes. */
+    .result-card.marked-similar,
+    .focus-view.marked-similar {
+      border-color: #2f855a;
+      box-shadow: 0 0 0 2px rgba(47, 133, 90, .35);
+    }
+    .result-card.marked-different,
+    .focus-view.marked-different {
+      border-color: #c05621;
+      box-shadow: 0 0 0 2px rgba(192, 86, 33, .35);
+    }
+    .focus-view.marked-similar,
+    .focus-view.marked-different { border-style: solid; border-width: 2px; }
+
+    /* A measure G1 switched off for a pair: empty bar, not a 0% bar. */
+    .metric-bar.inactive { opacity: .55; }
+    .metric-bar.inactive .bar { background: repeating-linear-gradient(
+      45deg, transparent, transparent 3px, currentColor 3px, currentColor 4px); opacity: .25; }
+    .chip.inactive { opacity: .6; font-style: italic; }
+
+    /* Line roles in the query-line picker and result chips. A refuted try is a
+       real line to compare against, but it does not happen — flag it. */
+    .qline-btn.role-refuted { border-style: dashed; }
+    .qline-btn.role-dual    { font-style: italic; }
+    .chip.warn { background: #fffaf0; border-color: #dd6b20; color: #9c4221; }
+    /* The ABML model's score and its strongest rules (full rule on hover). */
+    .chip.abml { border-color: #2b6cb0; color: #2c5282; }
+    .line-note { font-size: .78rem; opacity: .75; margin: .3rem 0 .15rem; }
+
+    /* Which line of a study a result card is about. A study can now appear
+       more than once — once per line that matched — so every card says which. */
+    .line-tag {
+      display: inline-block; margin-left: .35rem; padding: 0 .35rem;
+      border: 1px solid currentColor; border-radius: 3px;
+      font-size: .68rem; letter-spacing: .04em; opacity: .8; vertical-align: middle;
+    }
+    .line-tag.refuted { border-style: dashed; color: #9c4221; }
+    .line-tag.sibling { opacity: .55; border-style: dotted; }
+
+    /* Other lines of the same study: one click away, not competing for a slot
+       in the grid. Still individually markable — the learning example is the
+       line, only the display is de-duplicated. */
+    .sib-toggle { display: block; width: 100%; margin: .4rem 0 0;
+                  font-size: .74rem; opacity: .8; }
+    .sib-toggle.open { opacity: 1; }
+    .siblings { display: grid; gap: .5rem; margin-top: .5rem;
+                padding-left: .6rem; border-left: 2px solid currentColor;
+                border-left-color: rgba(128,128,128,.35); }
+    .sibling-card { border: 1px solid rgba(128,128,128,.35); border-radius: 6px;
+                    padding: .4rem; }
+    .sibling-card .header { display: flex; align-items: center; gap: .4rem;
+                            font-size: .74rem; margin-top: .3rem; }
+    .sibling-card.marked-similar   { border-color: #2f855a;
+                                     box-shadow: 0 0 0 2px rgba(47,133,90,.35); }
+    .sibling-card.marked-different { border-color: #c05621;
+                                     box-shadow: 0 0 0 2px rgba(192,86,33,.35); }
+
+    /* The aesthetics control is a checkbox that owns a slider: off means the
+       measure is not computed, so the weight has nothing to say and is greyed
+       out rather than left looking editable at 0. */
+    .toggle-label { display: flex; align-items: center; gap: .4rem;
+                    cursor: pointer; }
+    .toggle-label input { margin: 0; cursor: pointer; }
+    #aesthetics-block.off { opacity: .55; }
+    #aesthetics-block.off input[type=range] { cursor: not-allowed; }
+    #aesthetics-block.off .toggle-label,
+    #aesthetics-block.off .toggle-label input { cursor: pointer; opacity: 1; }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <button id="menu-toggle" class="menu-toggle" aria-label="Open re-rank weights" aria-expanded="false" aria-controls="controls-drawer">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="title">
+    <span class="serif">Chess Study Similarity</span>
+    <span class="subtitle">Interactive retrieval over the unified-document index</span>
+    <details class="page-nav">
+      <summary>Views</summary>
+      <nav class="page-nav-menu">
+        <a href="/">Similarity explorer</a>
+        <a href="/analysis">Study analysis</a>
+        <a href="/testing">Testing mode</a>
+      </nav>
+    </details>
+  </div>
+  <div class="picker-wrap">
+    <label for="study-picker" class="micro">query study (1–N)</label>
+    <input id="study-picker" type="number" min="1" step="1" value="1" disabled>
+  </div>
+</header>
+
+<main>
+
+  <!-- Left rail: query board + metadata ------------------------------------ -->
+  <aside class="query-panel">
+    <h2 class="serif">Query</h2>
+    <div id="query-board" class="board board-lg"></div>
+    <div id="query-player" class="player-host"></div>
+    <div id="query-lines" class="query-lines"></div>
+    <div id="query-meta" class="meta-block">
+      <p class="muted">Pick a study from the dropdown.</p>
+    </div>
+  </aside>
+
+  <!-- Right rail: results -------------------------------------------------- -->
+  <section class="results-panel">
+    <div id="focus-view" class="focus-view" hidden></div>
+    <div class="results-header">
+      <h2 class="serif"><span id="results-title">Top-5 similar studies</span></h2>
+      <div class="results-tools">
+        <label class="micro muted" for="top-k">show</label>
+        <select id="top-k">
+          <option value="5">5</option>
+          <option value="9">9</option>
+          <option value="12">12</option>
+          <option value="16">16</option>
+          <option value="25">25</option>
+          <option value="auto" selected>auto</option>
+        </select>
+        <span id="status" class="micro muted"></span>
+      </div>
+    </div>
+    <div id="export-bar" class="export-bar"></div>
+    <div id="results-grid" class="results-grid"></div>
+  </section>
+
+</main>
+
+<!-- Left drawer: re-rank controls (opened with the burger) ----------------- -->
+<aside class="controls-panel drawer" id="controls-drawer" aria-hidden="true">
+    <h2 class="serif">Re-rank weights</h2>
+    <p class="micro muted">
+      Sliders are normalized — only the proportions matter.
+      Each metric scores how similar a candidate is along one axis;
+      the final ranking is a weighted blend.
+    </p>
+
+    <div class="slider" id="abml-block">
+      <label class="toggle-label">
+        <input type="checkbox" id="rank-abml">
+        <span>Rank by the ABML model</span>
+      </label>
+      <p class="micro muted">Orders the pool by the rules learned with the expert's
+        arguments, which compare the two studies' main lines. The weights below
+        then only break ties and pick each study's line. Main query line only.</p>
+    </div>
+
+    <div class="slider-group" id="weight-sliders">
+      <div class="slider">
+        <div class="slider-head"><span>BM25 token overlap</span><b id="v-bm25">0.50</b></div>
+        <input type="range" id="w-bm25" min="0" max="1" step="0.01" value="0.50">
+        <p class="micro muted">Lucene full-text overlap on the unified document.</p>
+      </div>
+      <div class="slider">
+        <div class="slider-head"><span>Tactic Jaccard</span><b id="v-tac">0.25</b></div>
+        <input type="range" id="w-tac" min="0" max="1" step="0.01" value="0.25">
+        <p class="micro muted">Overlap of detected motifs (PIN, FORK, SKW, DIS).</p>
+      </div>
+      <div class="slider">
+        <div class="slider-head"><span>Move-edit similarity</span><b id="v-mov">0.15</b></div>
+        <input type="range" id="w-mov" min="0" max="1" step="0.01" value="0.15">
+        <p class="micro muted">1 − normalized Levenshtein on UCI move sequences.</p>
+      </div>
+      <div class="slider">
+        <div class="slider-head"><span>General-flag Jaccard</span><b id="v-gen">0.10</b></div>
+        <input type="range" id="w-gen" min="0" max="1" step="0.01" value="0.10">
+        <p class="micro muted">Jaccard similarity solution-flag frequency vectors (?+, ?S, ?ox, …).</p>
+      </div>
+      <div class="slider" id="aesthetics-block">
+        <div class="slider-head">
+          <label class="toggle-label">
+            <input type="checkbox" id="w-aes-on">
+            <span>Aesthetic principles</span>
+          </label>
+          <b id="v-aes">0.20</b>
+        </div>
+        <input type="range" id="w-aes" min="0" max="1" step="0.01" value="0.20" disabled>
+        <p class="micro muted">Chesthetica sparsity, move geometry, underpromotion and cross-check.
+          Off by default: untested against expert labels, and off means not
+          computed at all, not weighted zero.</p>
+      </div>
+    </div>
+
+    <h3 class="serif sub">Field boosts</h3>
+    <p class="micro muted">
+      How much each Lucene field counts during BM25 retrieval.
+    </p>
+    <div class="slider-group">
+      <div class="slider compact">
+        <div class="slider-head"><span>static</span><b id="v-bs">1.0</b></div>
+        <input type="range" id="b-static" min="0" max="3" step="0.1" value="1.0">
+      </div>
+      <div class="slider compact">
+        <div class="slider-head"><span>line</span><b id="v-bl">2.0</b></div>
+        <input type="range" id="b-line" min="0" max="3" step="0.1" value="2.0">
+      </div>
+    </div>
+
+    <h3 class="serif sub">Profiles</h3>
+    <p class="micro muted">Quick presets — overrides the sliders above.</p>
+    <div id="profiles" class="profiles"></div>
+    <button id="reset" class="ghost">Reset to defaults</button>
+
+    <button id="slider-info" class="ghost info-btn">What does each control do?</button>
+</aside>
+
+<div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+<!-- Info popup: what each control does ------------------------------------- -->
+<div id="info-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="info-title" hidden>
+  <div class="modal-card">
+    <button id="info-close" class="modal-close" aria-label="Close">×</button>
+    <h2 id="info-title" class="serif">What each control does</h2>
+
+    <h3 class="serif sub">Rank by the ABML model</h3>
+    <dl class="info-list">
+      <dt>ABML score</dt>
+      <dd>The rules learned in the ABML loop on Kuznetsov's pairs, with the
+        expert's arguments and concepts, score every candidate <b>study</b>
+        against the query study from their main lines; the pool is ordered by
+        that score. All lines of a study share its score, so the query must be
+        searched with its main line. The score ranks — it is not a probability
+        to cut at 0.5: the model learned on as many similar as different pairs,
+        and a pool has far fewer similar ones. In testing mode each card shows
+        the score, how many rules fired, and the three that pull hardest (hover
+        a rule for its full condition).</dd>
+    </dl>
+
+    <h3 class="serif sub">Re-rank weights</h3>
+    <dl class="info-list">
+      <dt>BM25 token overlap</dt>
+      <dd>Lucene's full-text BM25 score over the study's unified document — its
+        position, pawn-structure, dynamic-flag and theme tokens — expressed as a
+        percentage of the query's score against itself. It measures raw shared
+        vocabulary between two studies. Raise it to trust overall textual
+        similarity; it is the broadest, least specific signal.</dd>
+
+      <dt>Tactic Jaccard</dt>
+      <dd>Set overlap (Jaccard) of the detected tactical motifs PIN, FORK, SKW and
+        DIS. It asks whether two studies contain the same kinds of tactical ideas,
+        ignoring where the pieces sit. Raise it to surface studies built on the
+        same tactics even from a different position.</dd>
+
+      <dt>Move-edit similarity</dt>
+      <dd>One minus the normalized Levenshtein (edit) distance between the two
+        <b>matched lines'</b> UCI move sequences — the query line you picked and
+        the candidate line shown on the card, not the two main lines. It rewards studies whose concrete moves
+        run in nearly the same order. Raise it when you want the same solution
+        played out, not just the same abstract idea.</dd>
+
+      <dt>General-flag Jaccard</dt>
+      <dd>Jaccard overlap of the whole-solution dynamic flags such as ?+ (check),
+        ?# (mate), ?S (sacrifice) and ?ox (capture). It compares how the
+        solutions behave overall rather than their exact moves. Raise it to group
+        studies that end the same way, e.g. both finishing in a sacrificial
+        mate.</dd>
+
+      <dt>Aesthetic principles</dt>
+      <dd>How closely the two lines agree on four of Chesthetica's aesthetic
+        principles: <b>sparsity</b> (how spread out the starting position is),
+        <b>move geometry</b> (distance travelled per move over each piece's
+        power, averaged over the solver's moves), <b>underpromotion</b> and
+        <b>cross-check</b> (answering a check with a check).
+        Each difference is measured against that feature's spread over the
+        whole collection, so two studies a full inter-decile range apart score
+        0. Geometry drops out when neither line moves a rook, bishop or queen —
+        there it counts move types rather than geometry — and underpromotion and
+        cross-check drop out when neither line has one; the card tells you which
+        terms actually spoke.
+        <br><br>This is the one measure that has not been tested against
+        expert labels, so it is <b>off</b> by default — and off means not
+        computed, not blended and not shown, rather than weighted zero. Switch
+        it on to look for studies that <i>feel</i> alike — similarly open or
+        crowded boards, similarly sweeping or shuffling play — rather than
+        sharing material or motifs. Picking any profile switches it back
+        off: the profiles are presets of the four measures that have been
+        tested.</dd>
+    </dl>
+
+    <h3 class="serif sub">Field boosts</h3>
+    <dl class="info-list">
+      <dt>static · line</dt>
+      <dd>These act earlier than the weights: they scale how much each Lucene
+        field counts while the initial BM25 candidate pool is pulled. <b>static</b>
+        weights piece placement and pawn structure; <b>line</b> weights the moves
+        and motifs of the one line being compared. Boost a field to pull more
+        candidates resembling the query in that respect before re-ranking.
+        <br><br>There is no separate <i>variations</i> boost any more: retrieval
+        works on lines, so a variation of one study has to be able to match
+        another study's main line — which means their tokens share one field.
+        Each result instead tells you <i>which</i> line matched and what kind of
+        line it is (main line, alternative defence, dual, or refuted try).</dd>
+    </dl>
+
+    <p class="micro muted">Profiles below the sliders are saved combinations of
+      all of the above for common search intents.</p>
+  </div>
+</div>
+
+
+<script>
+  // Set the page mode before the module loads so CSS can react without flash.
+  document.documentElement.dataset.mode =
+    location.pathname.replace(/\/+$/, '') === '/testing' ? 'testing' : 'default';
+  // Highlight the current view in the navigation dropdown.
+  (function () {
+    const path = location.pathname.replace(/\/+$/, '') || '/';
+    const active = path === '/testing' ? '/testing' : '/';
+    const link = document.querySelector(`.page-nav-menu a[href="${active}"]`);
+    if (link) link.setAttribute('aria-current', 'page');
+  })();
+</script>
+<script type="module" src="/app.js"></script>
+
+</body>
+</html>

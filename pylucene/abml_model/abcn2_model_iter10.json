@@ -1,0 +1,6288 @@
+{
+ "meta": {
+  "opis": "ABCN2 (evc=False, m=2, parent_alpha=0.05) with arguments, ABML loop after iteration 10; interim",
+  "domena": "domena_iter10_20261120-135804.tab",
+  "domena_sha256": "06607a5aeb505ef98f7fb0756418efc2d94625ec4e25a0fbc62928452d22a422",
+  "pravil_v_seznamu": 194,
+  "koncepti_sah_sha256": "d6dc60d6e11346ceb106bf08cc8852e18c5eb61b9bbdd095db14d618de89f15a",
+  "abml_sah_sha256": "82df07e66918d3ae9c0b0ab7b19e6f4c206783f3c4c352b5a9673b77e1d82915",
+  "izvozeno": "2026-11-20 16:34:19",
+  "napoved": "Orange CN2UnorderedClassifier.unordered_predict; last rule = default"
+ },
+ "razredi": [
+  "podobno",
+  "različno"
+ ],
+ "atributi": [
+  {
+   "ime": "ends_in_mate_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "ends_in_mate_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "ends_in_mate_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.20833333333333334
+  },
+  {
+   "ime": "stalemate_happens_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemate_happens_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemate_happens_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.13333333333333333
+  },
+  {
+   "ime": "underpromotion_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "underpromotion_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "underpromotion_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.14166666666666666
+  },
+  {
+   "ime": "battery_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "battery_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "battery_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.21666666666666667
+  },
+  {
+   "ime": "quiet_battery_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "quiet_battery_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "quiet_battery_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.09166666666666666
+  },
+  {
+   "ime": "ends_in_queen_ending_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "ends_in_queen_ending_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "ends_in_queen_ending_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.03333333333333333
+  },
+  {
+   "ime": "main_line_ends_in_repetition_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "main_line_ends_in_repetition_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "main_line_ends_in_repetition_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.08333333333333333
+  },
+  {
+   "ime": "stalemated_king_in_corner_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemated_king_in_corner_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemated_king_in_corner_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.016666666666666666
+  },
+  {
+   "ime": "stalemated_king_on_edge_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemated_king_on_edge_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemated_king_on_edge_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.06666666666666667
+  },
+  {
+   "ime": "quiet_sacrifices_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.775
+  },
+  {
+   "ime": "quiet_sacrifices_c",
+   "vrsta": "zvezen",
+   "nadomestek": 0.7916666666666666
+  },
+  {
+   "ime": "quiet_sacrifices_razlika",
+   "vrsta": "zvezen",
+   "nadomestek": 1.1
+  },
+  {
+   "ime": "quiet_sacrifices_min",
+   "vrsta": "zvezen",
+   "nadomestek": 0.23333333333333334
+  },
+  {
+   "ime": "sacrifices_by_solver_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.7833333333333333
+  },
+  {
+   "ime": "sacrifices_by_solver_c",
+   "vrsta": "zvezen",
+   "nadomestek": 0.6916666666666667
+  },
+  {
+   "ime": "sacrifices_by_solver_razlika",
+   "vrsta": "zvezen",
+   "nadomestek": 0.7666666666666667
+  },
+  {
+   "ime": "sacrifices_by_solver_min",
+   "vrsta": "zvezen",
+   "nadomestek": 0.3541666666666667
+  },
+  {
+   "ime": "desperado_offers_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.5083333333333333
+  },
+  {
+   "ime": "desperado_offers_c",
+   "vrsta": "zvezen",
+   "nadomestek": 0.5041666666666667
+  },
+  {
+   "ime": "desperado_offers_razlika",
+   "vrsta": "zvezen",
+   "nadomestek": 0.6666666666666666
+  },
+  {
+   "ime": "desperado_offers_min",
+   "vrsta": "zvezen",
+   "nadomestek": 0.17291666666666666
+  },
+  {
+   "ime": "stalemate_offer_count_q",
+   "vrsta": "zvezen",
+   "nadomestek": 0.25833333333333336
+  },
+  {
+   "ime": "stalemate_offer_count_c",
+   "vrsta": "zvezen",
+   "nadomestek": 0.3958333333333333
+  },
+  {
+   "ime": "stalemate_offer_count_razlika",
+   "vrsta": "zvezen",
+   "nadomestek": 0.49583333333333335
+  },
+  {
+   "ime": "stalemate_offer_count_min",
+   "vrsta": "zvezen",
+   "nadomestek": 0.07916666666666666
+  },
+  {
+   "ime": "lone_queen_phase_plies_q",
+   "vrsta": "zvezen",
+   "nadomestek": 1.025
+  },
+  {
+   "ime": "lone_queen_phase_plies_c",
+   "vrsta": "zvezen",
+   "nadomestek": 1.4708333333333334
+  },
+  {
+   "ime": "lone_queen_phase_plies_razlika",
+   "vrsta": "zvezen",
+   "nadomestek": 1.725
+  },
+  {
+   "ime": "lone_queen_phase_plies_min",
+   "vrsta": "zvezen",
+   "nadomestek": 0.3854166666666667
+  },
+  {
+   "ime": "n_plies_q",
+   "vrsta": "zvezen",
+   "nadomestek": 18.066666666666666
+  },
+  {
+   "ime": "n_plies_c",
+   "vrsta": "zvezen",
+   "nadomestek": 19.3125
+  },
+  {
+   "ime": "n_plies_razlika",
+   "vrsta": "zvezen",
+   "nadomestek": 7.016666666666667
+  },
+  {
+   "ime": "n_plies_min",
+   "vrsta": "zvezen",
+   "nadomestek": 15.18125
+  },
+  {
+   "ime": "final_outcome_type_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "da"
+  },
+  {
+   "ime": "mating_piece_type_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "promo_attacker_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "promo_defender_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "stalemate_cage_pieces_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "quiet_sacrifice_piece_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "desperado_piece_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "end_material_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "final_outcome_type_q",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "drugo",
+    "mat",
+    "pat",
+    "promocija"
+   ],
+   "nadomestek": "drugo"
+  },
+  {
+   "ime": "mating_piece_type_q",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "-",
+    "D",
+    "L",
+    "S",
+    "T",
+    "k"
+   ],
+   "nadomestek": "-"
+  },
+  {
+   "ime": "promo_attacker_q",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "-",
+    "B",
+    "N",
+    "NN",
+    "NNN",
+    "NQ",
+    "Q",
+    "QQ",
+    "R"
+   ],
+   "nadomestek": "-"
+  },
+  {
+   "ime": "promo_defender_q",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "-",
+    "N",
+    "Q"
+   ],
+   "nadomestek": "-"
+  },
+  {
+   "ime": "attacker_piece_set_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "defender_piece_set_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "material_signature_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "skupni_polozaji",
+   "vrsta": "zvezen",
+   "nadomestek": 0.03333333333333333
+  },
+  {
+   "ime": "skupni_polozaj_vsaj_en",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "poravnava_L1",
+   "vrsta": "zvezen",
+   "nadomestek": 0.28315700083333345
+  },
+  {
+   "ime": "jaccard_static_positions",
+   "vrsta": "zvezen",
+   "nadomestek": 0.022752455974576265
+  },
+  {
+   "ime": "jaccard_static_pawns",
+   "vrsta": "zvezen",
+   "nadomestek": 0.1017263881355932
+  },
+  {
+   "ime": "jaccard_dynamic_general",
+   "vrsta": "zvezen",
+   "nadomestek": 0.5313256631355932
+  },
+  {
+   "ime": "jaccard_dynamic_solution",
+   "vrsta": "zvezen",
+   "nadomestek": 0.2359483911016951
+  },
+  {
+   "ime": "jaccard_dynamic_tactics",
+   "vrsta": "zvezen",
+   "nadomestek": 0.1093069004237288
+  },
+  {
+   "ime": "jaccard_idea",
+   "vrsta": "zvezen",
+   "nadomestek": 0.1090660343749999
+  },
+  {
+   "ime": "razlicen_mehanizem_remija",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "podpromocija_samo_ena",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "desperado_trdnjava_samo_ena",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "razlicen_mehanizem_remija_it2",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "vec_podpromocij_samo_ena",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "mat_dva_skakaca_samo_ena",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "mat_samo_skakaci_ne_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "da"
+  },
+  {
+   "ime": "razlicen_mehanizem_remija_it4",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "razlicen_cilj",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "istobarvna_lovca_samo_ena",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "mat_s_samoblokado_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "cilj_promocija_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "po_ena_figura_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "mocnejse_figure_branilca_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "patni_motiv_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "patna_kletka_stiri_figure_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "enaka_vrsta_pata",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "enaka_vrsta_pata_a4",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "pat_na_robu_enako",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "enaka_vrsta_pata_a5",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "enaka_vrsta_pata_a6",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "enaka_vrsta_pata_a7",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "enaka_vrsta_pata_a8",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "razlicen_kraj_mata",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "razlicen_kraj_mata_a1",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "tema_skakacev_ne_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "da"
+  },
+  {
+   "ime": "mat_skakaca_s_samoblokado_ne_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "da"
+  },
+  {
+   "ime": "razlicno_stevilo_kmetov",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "ne"
+  },
+  {
+   "ime": "trdnjava_proti_dami_ne_oba",
+   "vrsta": "diskreten",
+   "vrednosti": [
+    "ne",
+    "da"
+   ],
+   "nadomestek": "da"
+  }
+ ],
+ "pravila": [
+  {
+   "R": 1,
+   "besedilo": "IF podpromocija_samo_ena==ne AND jaccard_idea>=0.171429 AND jaccard_static_positions>=0.025 AND razlicen_mehanizem_remija_it4==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.171429
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.025
+    ],
+    [
+     "razlicen_mehanizem_remija_it4",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.96875,
+    0.03125
+   ],
+   "utez": 30.0,
+   "pokritje": [
+    30,
+    0
+   ]
+  },
+  {
+   "R": 2,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND jaccard_dynamic_solution>=0.453125 AND podpromocija_samo_ena==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.453125
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9666666666666667,
+    0.03333333333333333
+   ],
+   "utez": 28.0,
+   "pokritje": [
+    28,
+    0
+   ]
+  },
+  {
+   "R": 3,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_idea>=0.166667 AND jaccard_static_positions>=0.025 AND jaccard_dynamic_solution>=0.294118 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.166667
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.025
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.294118
+    ]
+   ],
+   "verjetnosti": [
+    0.9655172413793104,
+    0.034482758620689655
+   ],
+   "utez": 27.0,
+   "pokritje": [
+    27,
+    0
+   ]
+  },
+  {
+   "R": 4,
+   "besedilo": "IF podpromocija_samo_ena==ne AND jaccard_idea>=0.171429 AND jaccard_static_positions>=0.025 AND jaccard_dynamic_solution>=0.294118 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.171429
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.025
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.294118
+    ]
+   ],
+   "verjetnosti": [
+    0.9655172413793104,
+    0.034482758620689655
+   ],
+   "utez": 27.0,
+   "pokritje": [
+    27,
+    0
+   ]
+  },
+  {
+   "R": 5,
+   "besedilo": "IF podpromocija_samo_ena==ne AND jaccard_idea>=0.171429 AND jaccard_static_positions>=0.025 AND poravnava_L1>=0.30303 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.171429
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.025
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.30303
+    ]
+   ],
+   "verjetnosti": [
+    0.9655172413793104,
+    0.034482758620689655
+   ],
+   "utez": 27.0,
+   "pokritje": [
+    27,
+    0
+   ]
+  },
+  {
+   "R": 6,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND jaccard_dynamic_solution>=0.453125 AND underpromotion_vsaj_en==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.453125
+    ],
+    [
+     "underpromotion_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9655172413793104,
+    0.034482758620689655
+   ],
+   "utez": 27.0,
+   "pokritje": [
+    27,
+    0
+   ]
+  },
+  {
+   "R": 7,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND sacrifices_by_solver_q>=1.0 AND promo_attacker_q!=N THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     1.0
+    ],
+    [
+     "promo_attacker_q",
+     "!=",
+     "N"
+    ]
+   ],
+   "verjetnosti": [
+    0.9629629629629629,
+    0.037037037037037035
+   ],
+   "utez": 25.0,
+   "pokritje": [
+    25,
+    0
+   ]
+  },
+  {
+   "R": 8,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND sacrifices_by_solver_q>=1.0 AND razlicen_mehanizem_remija==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     1.0
+    ],
+    [
+     "razlicen_mehanizem_remija",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9629629629629629,
+    0.037037037037037035
+   ],
+   "utez": 25.0,
+   "pokritje": [
+    25,
+    0
+   ]
+  },
+  {
+   "R": 9,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND sacrifices_by_solver_q>=1.0 AND main_line_ends_in_repetition_oba==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     1.0
+    ],
+    [
+     "main_line_ends_in_repetition_oba",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9615384615384616,
+    0.038461538461538464
+   ],
+   "utez": 24.0,
+   "pokritje": [
+    24,
+    0
+   ]
+  },
+  {
+   "R": 10,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND jaccard_static_pawns>=0.0909091 AND underpromotion_oba==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.0909091
+    ],
+    [
+     "underpromotion_oba",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.038461538461538464,
+    0.9615384615384616
+   ],
+   "utez": 24.0,
+   "pokritje": [
+    0,
+    24
+   ]
+  },
+  {
+   "R": 11,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND sacrifices_by_solver_q>=1.0 AND attacker_piece_set_enako==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     1.0
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.96,
+    0.04
+   ],
+   "utez": 23.0,
+   "pokritje": [
+    23,
+    0
+   ]
+  },
+  {
+   "R": 12,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND jaccard_static_pawns>=0.0909091 AND mating_piece_type_q!=S THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.0909091
+    ],
+    [
+     "mating_piece_type_q",
+     "!=",
+     "S"
+    ]
+   ],
+   "verjetnosti": [
+    0.04,
+    0.96
+   ],
+   "utez": 23.0,
+   "pokritje": [
+    0,
+    23
+   ]
+  },
+  {
+   "R": 13,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_idea>=0.166667 AND attacker_piece_set_enako==ne AND n_plies_c>=12.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.166667
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "n_plies_c",
+     ">=",
+     12.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9583333333333334,
+    0.041666666666666664
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    22,
+    0
+   ]
+  },
+  {
+   "R": 14,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND sacrifices_by_solver_q>=1.0 AND underpromotion_vsaj_en==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     1.0
+    ],
+    [
+     "underpromotion_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9583333333333334,
+    0.041666666666666664
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    22,
+    0
+   ]
+  },
+  {
+   "R": 15,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_idea>=0.166667 AND jaccard_static_positions>=0.025 AND jaccard_idea>=0.241379 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.166667
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.025
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.241379
+    ]
+   ],
+   "verjetnosti": [
+    0.9583333333333334,
+    0.041666666666666664
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    22,
+    0
+   ]
+  },
+  {
+   "R": 16,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_idea>=0.166667 AND n_plies_c>=23.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.166667
+    ],
+    [
+     "n_plies_c",
+     ">=",
+     23.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9565217391304348,
+    0.043478260869565216
+   ],
+   "utez": 21.0,
+   "pokritje": [
+    21,
+    0
+   ]
+  },
+  {
+   "R": 17,
+   "besedilo": "IF jaccard_static_pawns>=0.230769 AND defender_piece_set_enako==da AND n_plies_q>=11.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.230769
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "n_plies_q",
+     ">=",
+     11.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9523809523809523,
+    0.047619047619047616
+   ],
+   "utez": 19.0,
+   "pokritje": [
+    19,
+    0
+   ]
+  },
+  {
+   "R": 18,
+   "besedilo": "IF podpromocija_samo_ena==ne AND jaccard_idea>=0.171429 AND desperado_offers_c>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.171429
+    ],
+    [
+     "desperado_offers_c",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9523809523809523,
+    0.047619047619047616
+   ],
+   "utez": 19.0,
+   "pokritje": [
+    19,
+    0
+   ]
+  },
+  {
+   "R": 19,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_dynamic_solution>=0.453125 AND n_plies_c>=18.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.453125
+    ],
+    [
+     "n_plies_c",
+     ">=",
+     18.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9523809523809523,
+    0.047619047619047616
+   ],
+   "utez": 19.0,
+   "pokritje": [
+    19,
+    0
+   ]
+  },
+  {
+   "R": 20,
+   "besedilo": "IF enaka_vrsta_pata_a8==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "enaka_vrsta_pata_a8",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9523809523809523,
+    0.047619047619047616
+   ],
+   "utez": 19.0,
+   "pokritje": [
+    19,
+    0
+   ]
+  },
+  {
+   "R": 21,
+   "besedilo": "IF podpromocija_samo_ena==ne AND enaka_vrsta_pata_a5==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "enaka_vrsta_pata_a5",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9523809523809523,
+    0.047619047619047616
+   ],
+   "utez": 19.0,
+   "pokritje": [
+    19,
+    0
+   ]
+  },
+  {
+   "R": 22,
+   "besedilo": "IF jaccard_static_pawns>=0.230769 AND defender_piece_set_enako==da AND jaccard_static_pawns>=0.285714 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.230769
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.285714
+    ]
+   ],
+   "verjetnosti": [
+    0.95,
+    0.05
+   ],
+   "utez": 18.0,
+   "pokritje": [
+    18,
+    0
+   ]
+  },
+  {
+   "R": 23,
+   "besedilo": "IF podpromocija_samo_ena==da AND stalemate_offer_count_razlika>=1.0 AND sacrifices_by_solver_razlika>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "stalemate_offer_count_razlika",
+     ">=",
+     1.0
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.05,
+    0.95
+   ],
+   "utez": 18.0,
+   "pokritje": [
+    0,
+    18
+   ]
+  },
+  {
+   "R": 24,
+   "besedilo": "IF underpromotion_oba==da AND jaccard_idea>=0.0566038 THEN razred=podobno",
+   "pogoji": [
+    [
+     "underpromotion_oba",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.0566038
+    ]
+   ],
+   "verjetnosti": [
+    0.9444444444444444,
+    0.05555555555555555
+   ],
+   "utez": 16.0,
+   "pokritje": [
+    16,
+    0
+   ]
+  },
+  {
+   "R": 25,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_dynamic_solution>=0.453125 AND n_plies_razlika>=6.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.453125
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     6.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9444444444444444,
+    0.05555555555555555
+   ],
+   "utez": 16.0,
+   "pokritje": [
+    16,
+    0
+   ]
+  },
+  {
+   "R": 26,
+   "besedilo": "IF end_material_enako==da AND jaccard_dynamic_general>=0.5 THEN razred=podobno",
+   "pogoji": [
+    [
+     "end_material_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_dynamic_general",
+     ">=",
+     0.5
+    ]
+   ],
+   "verjetnosti": [
+    0.9444444444444444,
+    0.05555555555555555
+   ],
+   "utez": 16.0,
+   "pokritje": [
+    16,
+    0
+   ]
+  },
+  {
+   "R": 27,
+   "besedilo": "IF poravnava_L1<=0.291667 AND sacrifices_by_solver_razlika>=2.0 AND lone_queen_phase_plies_c>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "lone_queen_phase_plies_c",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.05555555555555555,
+    0.9444444444444444
+   ],
+   "utez": 16.0,
+   "pokritje": [
+    0,
+    16
+   ]
+  },
+  {
+   "R": 28,
+   "besedilo": "IF ends_in_mate_oba==da AND razlicen_kraj_mata==ne AND promo_attacker_q!=- THEN razred=podobno",
+   "pogoji": [
+    [
+     "ends_in_mate_oba",
+     "==",
+     "da"
+    ],
+    [
+     "razlicen_kraj_mata",
+     "==",
+     "ne"
+    ],
+    [
+     "promo_attacker_q",
+     "!=",
+     "-"
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 29,
+   "besedilo": "IF jaccard_idea>=0.119048 AND jaccard_static_positions>=0.0169492 AND lone_queen_phase_plies_razlika>=3.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.0169492
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 30,
+   "besedilo": "IF end_material_enako==da AND jaccard_idea>=0.228571 THEN razred=podobno",
+   "pogoji": [
+    [
+     "end_material_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.228571
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 31,
+   "besedilo": "IF final_outcome_type_enako==da AND jaccard_idea>=0.138889 AND main_line_ends_in_repetition_vsaj_en==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.138889
+    ],
+    [
+     "main_line_ends_in_repetition_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 32,
+   "besedilo": "IF jaccard_idea>=0.119048 AND stalemate_happens_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "stalemate_happens_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 33,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_static_pawns>=0.333333 AND jaccard_idea>=0.0625 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.333333
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.0625
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 34,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND lone_queen_phase_plies_razlika>=3.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 35,
+   "besedilo": "IF patni_motiv_oba==da AND enaka_vrsta_pata_a8==da AND pat_na_robu_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "patni_motiv_oba",
+     "==",
+     "da"
+    ],
+    [
+     "enaka_vrsta_pata_a8",
+     "==",
+     "da"
+    ],
+    [
+     "pat_na_robu_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9411764705882353,
+    0.058823529411764705
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    15,
+    0
+   ]
+  },
+  {
+   "R": 36,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_idea>=0.166667 AND defender_piece_set_enako==ne AND n_plies_q>=10.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.166667
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "n_plies_q",
+     ">=",
+     10.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9393939393939394,
+    0.06060606060606061
+   ],
+   "utez": 31.0,
+   "pokritje": [
+    30,
+    1
+   ]
+  },
+  {
+   "R": 37,
+   "besedilo": "IF ends_in_mate_oba==da AND razlicen_kraj_mata_a1==ne AND jaccard_static_positions>=0.0263158 THEN razred=podobno",
+   "pogoji": [
+    [
+     "ends_in_mate_oba",
+     "==",
+     "da"
+    ],
+    [
+     "razlicen_kraj_mata_a1",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.0263158
+    ]
+   ],
+   "verjetnosti": [
+    0.9375,
+    0.0625
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    14,
+    0
+   ]
+  },
+  {
+   "R": 38,
+   "besedilo": "IF podpromocija_samo_ena==ne AND poravnava_L1>=0.28125 AND sacrifices_by_solver_razlika>=2.0 AND n_plies_razlika>=3.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9375,
+    0.0625
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    14,
+    0
+   ]
+  },
+  {
+   "R": 39,
+   "besedilo": "IF underpromotion_oba==da AND mocnejse_figure_branilca_oba==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "underpromotion_oba",
+     "==",
+     "da"
+    ],
+    [
+     "mocnejse_figure_branilca_oba",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9375,
+    0.0625
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    14,
+    0
+   ]
+  },
+  {
+   "R": 40,
+   "besedilo": "IF podpromocija_samo_ena==ne AND patni_motiv_oba==da AND quiet_sacrifices_c>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "patni_motiv_oba",
+     "==",
+     "da"
+    ],
+    [
+     "quiet_sacrifices_c",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9375,
+    0.0625
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    14,
+    0
+   ]
+  },
+  {
+   "R": 41,
+   "besedilo": "IF final_outcome_type_enako==da AND jaccard_static_pawns>=0.333333 AND poravnava_L1>=0.24 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.333333
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.24
+    ]
+   ],
+   "verjetnosti": [
+    0.9375,
+    0.0625
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    14,
+    0
+   ]
+  },
+  {
+   "R": 42,
+   "besedilo": "IF jaccard_dynamic_solution>=0.395833 AND n_plies_razlika>=4.0 AND battery_vsaj_en==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.395833
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     4.0
+    ],
+    [
+     "battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9375,
+    0.0625
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    14,
+    0
+   ]
+  },
+  {
+   "R": 43,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND lone_queen_phase_plies_razlika>=1.0 AND jaccard_dynamic_general>=0.4 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     1.0
+    ],
+    [
+     "jaccard_dynamic_general",
+     ">=",
+     0.4
+    ]
+   ],
+   "verjetnosti": [
+    0.0625,
+    0.9375
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    0,
+    14
+   ]
+  },
+  {
+   "R": 44,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND lone_queen_phase_plies_razlika>=1.0 AND jaccard_dynamic_solution>=0.215686 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     1.0
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.215686
+    ]
+   ],
+   "verjetnosti": [
+    0.0625,
+    0.9375
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    0,
+    14
+   ]
+  },
+  {
+   "R": 45,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND quiet_battery_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "quiet_battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.0625,
+    0.9375
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    0,
+    14
+   ]
+  },
+  {
+   "R": 46,
+   "besedilo": "IF ends_in_mate_oba==da AND n_plies_razlika>=8.0 AND quiet_battery_vsaj_en==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "ends_in_mate_oba",
+     "==",
+     "da"
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     8.0
+    ],
+    [
+     "quiet_battery_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9333333333333333,
+    0.06666666666666667
+   ],
+   "utez": 13.0,
+   "pokritje": [
+    13,
+    0
+   ]
+  },
+  {
+   "R": 47,
+   "besedilo": "IF underpromotion_oba==da AND promo_attacker_q!=B THEN razred=podobno",
+   "pogoji": [
+    [
+     "underpromotion_oba",
+     "==",
+     "da"
+    ],
+    [
+     "promo_attacker_q",
+     "!=",
+     "B"
+    ]
+   ],
+   "verjetnosti": [
+    0.9333333333333333,
+    0.06666666666666667
+   ],
+   "utez": 13.0,
+   "pokritje": [
+    13,
+    0
+   ]
+  },
+  {
+   "R": 48,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND lone_queen_phase_plies_razlika>=1.0 AND jaccard_static_positions>=0.0128205 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     1.0
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.0128205
+    ]
+   ],
+   "verjetnosti": [
+    0.06666666666666667,
+    0.9333333333333333
+   ],
+   "utez": 13.0,
+   "pokritje": [
+    0,
+    13
+   ]
+  },
+  {
+   "R": 49,
+   "besedilo": "IF podpromocija_samo_ena==da AND stalemate_offer_count_razlika>=1.0 AND n_plies_razlika>=6.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "stalemate_offer_count_razlika",
+     ">=",
+     1.0
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     6.0
+    ]
+   ],
+   "verjetnosti": [
+    0.06666666666666667,
+    0.9333333333333333
+   ],
+   "utez": 13.0,
+   "pokritje": [
+    0,
+    13
+   ]
+  },
+  {
+   "R": 50,
+   "besedilo": "IF podpromocija_samo_ena==ne AND poravnava_L1>=0.28125 AND sacrifices_by_solver_razlika>=2.0 AND mating_piece_type_q!=k THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "mating_piece_type_q",
+     "!=",
+     "k"
+    ]
+   ],
+   "verjetnosti": [
+    0.9285714285714286,
+    0.07142857142857142
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    12,
+    0
+   ]
+  },
+  {
+   "R": 51,
+   "besedilo": "IF ends_in_mate_oba==da AND n_plies_razlika>=8.0 AND battery_oba==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "ends_in_mate_oba",
+     "==",
+     "da"
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     8.0
+    ],
+    [
+     "battery_oba",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9285714285714286,
+    0.07142857142857142
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    12,
+    0
+   ]
+  },
+  {
+   "R": 52,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND istobarvna_lovca_samo_ena==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "istobarvna_lovca_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9285714285714286,
+    0.07142857142857142
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    12,
+    0
+   ]
+  },
+  {
+   "R": 53,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND quiet_sacrifices_c>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "quiet_sacrifices_c",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9285714285714286,
+    0.07142857142857142
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    12,
+    0
+   ]
+  },
+  {
+   "R": 54,
+   "besedilo": "IF poravnava_L1>=0.291667 AND sacrifices_by_solver_c>=2.0 AND desperado_piece_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_c",
+     ">=",
+     2.0
+    ],
+    [
+     "desperado_piece_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9285714285714286,
+    0.07142857142857142
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    12,
+    0
+   ]
+  },
+  {
+   "R": 55,
+   "besedilo": "IF final_outcome_type_enako==da AND jaccard_static_positions>=0.114286 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.114286
+    ]
+   ],
+   "verjetnosti": [
+    0.9285714285714286,
+    0.07142857142857142
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    12,
+    0
+   ]
+  },
+  {
+   "R": 56,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND lone_queen_phase_plies_q>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "lone_queen_phase_plies_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.07142857142857142,
+    0.9285714285714286
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    0,
+    12
+   ]
+  },
+  {
+   "R": 57,
+   "besedilo": "IF poravnava_L1<=0.291667 AND vec_podpromocij_samo_ena==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "vec_podpromocij_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.07142857142857142,
+    0.9285714285714286
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    0,
+    12
+   ]
+  },
+  {
+   "R": 58,
+   "besedilo": "IF stalemate_offer_count_min>=1.0 AND desperado_piece_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "stalemate_offer_count_min",
+     ">=",
+     1.0
+    ],
+    [
+     "desperado_piece_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9230769230769231,
+    0.07692307692307693
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    11,
+    0
+   ]
+  },
+  {
+   "R": 59,
+   "besedilo": "IF underpromotion_oba==da AND ends_in_mate_vsaj_en==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "underpromotion_oba",
+     "==",
+     "da"
+    ],
+    [
+     "ends_in_mate_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9230769230769231,
+    0.07692307692307693
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    11,
+    0
+   ]
+  },
+  {
+   "R": 60,
+   "besedilo": "IF poravnava_L1>=0.291667 AND jaccard_static_pawns>=0.333333 AND n_plies_c>=17.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.333333
+    ],
+    [
+     "n_plies_c",
+     ">=",
+     17.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9230769230769231,
+    0.07692307692307693
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    11,
+    0
+   ]
+  },
+  {
+   "R": 61,
+   "besedilo": "IF poravnava_L1>=0.291667 AND quiet_sacrifice_piece_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "quiet_sacrifice_piece_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9230769230769231,
+    0.07692307692307693
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    11,
+    0
+   ]
+  },
+  {
+   "R": 62,
+   "besedilo": "IF razlicen_kraj_mata_a1==da AND tema_skakacev_ne_oba==da AND mat_skakaca_s_samoblokado_ne_oba==da THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_kraj_mata_a1",
+     "==",
+     "da"
+    ],
+    [
+     "tema_skakacev_ne_oba",
+     "==",
+     "da"
+    ],
+    [
+     "mat_skakaca_s_samoblokado_ne_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.07692307692307693,
+    0.9230769230769231
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    0,
+    11
+   ]
+  },
+  {
+   "R": 63,
+   "besedilo": "IF razlicen_mehanizem_remija_it2==da AND jaccard_static_positions<=0.0114943 AND n_plies_razlika>=8.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija_it2",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_static_positions",
+     "<=",
+     0.0114943
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     8.0
+    ]
+   ],
+   "verjetnosti": [
+    0.07692307692307693,
+    0.9230769230769231
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    0,
+    11
+   ]
+  },
+  {
+   "R": 64,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND n_plies_min>=21.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "n_plies_min",
+     ">=",
+     21.0
+    ]
+   ],
+   "verjetnosti": [
+    0.07692307692307693,
+    0.9230769230769231
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    0,
+    11
+   ]
+  },
+  {
+   "R": 65,
+   "besedilo": "IF quiet_sacrifices_min>=2.0 AND final_outcome_type_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "quiet_sacrifices_min",
+     ">=",
+     2.0
+    ],
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.9166666666666666,
+    0.08333333333333333
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    10,
+    0
+   ]
+  },
+  {
+   "R": 66,
+   "besedilo": "IF jaccard_idea>=0.119048 AND jaccard_static_positions>=0.0169492 AND n_plies_razlika>=7.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.0169492
+    ],
+    [
+     "n_plies_razlika",
+     ">=",
+     7.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9166666666666666,
+    0.08333333333333333
+   ],
+   "utez": 34.0,
+   "pokritje": [
+    32,
+    2
+   ]
+  },
+  {
+   "R": 67,
+   "besedilo": "IF razlicen_mehanizem_remija_it2==da AND jaccard_idea<=0.0980392 AND lone_queen_phase_plies_c>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija_it2",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0980392
+    ],
+    [
+     "lone_queen_phase_plies_c",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.08333333333333333,
+    0.9166666666666666
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    0,
+    10
+   ]
+  },
+  {
+   "R": 68,
+   "besedilo": "IF jaccard_idea<=0.119048 AND razlicen_mehanizem_remija==da AND lone_queen_phase_plies_razlika>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "razlicen_mehanizem_remija",
+     "==",
+     "da"
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.08333333333333333,
+    0.9166666666666666
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    0,
+    10
+   ]
+  },
+  {
+   "R": 69,
+   "besedilo": "IF poravnava_L1<=0.291667 AND sacrifices_by_solver_razlika>=2.0 AND n_plies_q>=23.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "n_plies_q",
+     ">=",
+     23.0
+    ]
+   ],
+   "verjetnosti": [
+    0.08333333333333333,
+    0.9166666666666666
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    0,
+    10
+   ]
+  },
+  {
+   "R": 70,
+   "besedilo": "IF podpromocija_samo_ena==da AND stalemate_offer_count_razlika>=1.0 AND stalemated_king_in_corner_vsaj_en==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "stalemate_offer_count_razlika",
+     ">=",
+     1.0
+    ],
+    [
+     "stalemated_king_in_corner_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.08695652173913043,
+    0.9130434782608695
+   ],
+   "utez": 21.0,
+   "pokritje": [
+    1,
+    20
+   ]
+  },
+  {
+   "R": 71,
+   "besedilo": "IF jaccard_static_pawns>=0.230769 AND ends_in_mate_q>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.230769
+    ],
+    [
+     "ends_in_mate_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9090909090909091,
+    0.09090909090909091
+   ],
+   "utez": 9.0,
+   "pokritje": [
+    9,
+    0
+   ]
+  },
+  {
+   "R": 72,
+   "besedilo": "IF jaccard_idea<=0.119048 AND desperado_offers_c>=2.0 AND jaccard_dynamic_solution>=0.222222 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "desperado_offers_c",
+     ">=",
+     2.0
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.222222
+    ]
+   ],
+   "verjetnosti": [
+    0.09090909090909091,
+    0.9090909090909091
+   ],
+   "utez": 9.0,
+   "pokritje": [
+    0,
+    9
+   ]
+  },
+  {
+   "R": 73,
+   "besedilo": "IF final_outcome_type_enako==ne AND vec_podpromocij_samo_ena==da THEN razred=različno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "vec_podpromocij_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.09090909090909091,
+    0.9090909090909091
+   ],
+   "utez": 9.0,
+   "pokritje": [
+    0,
+    9
+   ]
+  },
+  {
+   "R": 74,
+   "besedilo": "IF poravnava_L1<=0.291667 AND podpromocija_samo_ena==da AND battery_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.09523809523809523,
+    0.9047619047619048
+   ],
+   "utez": 19.0,
+   "pokritje": [
+    1,
+    18
+   ]
+  },
+  {
+   "R": 75,
+   "besedilo": "IF promo_attacker_enako==da AND ends_in_mate_vsaj_en==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "promo_attacker_enako",
+     "==",
+     "da"
+    ],
+    [
+     "ends_in_mate_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.9,
+    0.1
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    8,
+    0
+   ]
+  },
+  {
+   "R": 76,
+   "besedilo": "IF jaccard_static_pawns>=0.230769 AND quiet_sacrifices_razlika>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.230769
+    ],
+    [
+     "quiet_sacrifices_razlika",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.9,
+    0.1
+   ],
+   "utez": 18.0,
+   "pokritje": [
+    17,
+    1
+   ]
+  },
+  {
+   "R": 77,
+   "besedilo": "IF razlicen_mehanizem_remija_it4==da THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija_it4",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.1,
+    0.9
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    0,
+    8
+   ]
+  },
+  {
+   "R": 78,
+   "besedilo": "IF podpromocija_samo_ena==da AND jaccard_idea<=0.075 AND battery_q>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.075
+    ],
+    [
+     "battery_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.1,
+    0.9
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    0,
+    8
+   ]
+  },
+  {
+   "R": 79,
+   "besedilo": "IF podpromocija_samo_ena==da AND final_outcome_type_q==promocija THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "final_outcome_type_q",
+     "==",
+     "promocija"
+    ]
+   ],
+   "verjetnosti": [
+    0.1,
+    0.9
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    0,
+    8
+   ]
+  },
+  {
+   "R": 80,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND n_plies_q>=25.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "n_plies_q",
+     ">=",
+     25.0
+    ]
+   ],
+   "verjetnosti": [
+    0.1,
+    0.9
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    0,
+    8
+   ]
+  },
+  {
+   "R": 81,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND stalemated_king_on_edge_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "stalemated_king_on_edge_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.1,
+    0.9
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    0,
+    8
+   ]
+  },
+  {
+   "R": 82,
+   "besedilo": "IF jaccard_idea>=0.119048 AND jaccard_static_positions>=0.0169492 AND n_plies_c>=13.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.0169492
+    ],
+    [
+     "n_plies_c",
+     ">=",
+     13.0
+    ]
+   ],
+   "verjetnosti": [
+    0.8983050847457628,
+    0.1016949152542373
+   ],
+   "utez": 57.0,
+   "pokritje": [
+    52,
+    5
+   ]
+  },
+  {
+   "R": 83,
+   "besedilo": "IF jaccard_idea>=0.119048 AND defender_piece_set_enako==ne AND main_line_ends_in_repetition_vsaj_en==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "main_line_ends_in_repetition_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8947368421052632,
+    0.10526315789473684
+   ],
+   "utez": 17.0,
+   "pokritje": [
+    16,
+    1
+   ]
+  },
+  {
+   "R": 84,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND battery_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.10810810810810811,
+    0.8918918918918919
+   ],
+   "utez": 35.0,
+   "pokritje": [
+    3,
+    32
+   ]
+  },
+  {
+   "R": 85,
+   "besedilo": "IF podpromocija_samo_ena==da AND jaccard_idea<=0.075 AND jaccard_static_pawns<=0.0588235 THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.075
+    ],
+    [
+     "jaccard_static_pawns",
+     "<=",
+     0.0588235
+    ]
+   ],
+   "verjetnosti": [
+    0.1111111111111111,
+    0.8888888888888888
+   ],
+   "utez": 34.0,
+   "pokritje": [
+    3,
+    31
+   ]
+  },
+  {
+   "R": 86,
+   "besedilo": "IF razlicen_mehanizem_remija_it2==da AND jaccard_idea<=0.0980392 AND final_outcome_type_q==drugo THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija_it2",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0980392
+    ],
+    [
+     "final_outcome_type_q",
+     "==",
+     "drugo"
+    ]
+   ],
+   "verjetnosti": [
+    0.1111111111111111,
+    0.8888888888888888
+   ],
+   "utez": 16.0,
+   "pokritje": [
+    1,
+    15
+   ]
+  },
+  {
+   "R": 87,
+   "besedilo": "IF podpromocija_samo_ena==da AND jaccard_idea<=0.075 AND defender_piece_set_enako==da THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.075
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.1111111111111111,
+    0.8888888888888888
+   ],
+   "utez": 7.0,
+   "pokritje": [
+    0,
+    7
+   ]
+  },
+  {
+   "R": 88,
+   "besedilo": "IF poravnava_L1<=0.291667 AND podpromocija_samo_ena==da AND attacker_piece_set_enako==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.1111111111111111,
+    0.8888888888888888
+   ],
+   "utez": 7.0,
+   "pokritje": [
+    0,
+    7
+   ]
+  },
+  {
+   "R": 89,
+   "besedilo": "IF jaccard_idea<=0.119048 AND podpromocija_samo_ena==da AND stalemate_happens_oba==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "stalemate_happens_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.1111111111111111,
+    0.8888888888888888
+   ],
+   "utez": 7.0,
+   "pokritje": [
+    0,
+    7
+   ]
+  },
+  {
+   "R": 90,
+   "besedilo": "IF poravnava_L1<=0.291667 AND razlicen_cilj==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "razlicen_cilj",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.1111111111111111,
+    0.8888888888888888
+   ],
+   "utez": 7.0,
+   "pokritje": [
+    0,
+    7
+   ]
+  },
+  {
+   "R": 91,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND jaccard_static_positions>=0.0117647 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "jaccard_static_positions",
+     ">=",
+     0.0117647
+    ]
+   ],
+   "verjetnosti": [
+    0.11363636363636363,
+    0.8863636363636364
+   ],
+   "utez": 42.0,
+   "pokritje": [
+    4,
+    38
+   ]
+  },
+  {
+   "R": 92,
+   "besedilo": "IF poravnava_L1<=0.291667 AND podpromocija_samo_ena==da AND poravnava_L1>=0.235294 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.235294
+    ]
+   ],
+   "verjetnosti": [
+    0.11538461538461539,
+    0.8846153846153846
+   ],
+   "utez": 24.0,
+   "pokritje": [
+    2,
+    22
+   ]
+  },
+  {
+   "R": 93,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND sacrifices_by_solver_q>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.8823529411764706,
+    0.11764705882352941
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    14,
+    1
+   ]
+  },
+  {
+   "R": 94,
+   "besedilo": "IF stalemate_offer_count_min>=1.0 AND stalemate_offer_count_q>=3.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "stalemate_offer_count_min",
+     ">=",
+     1.0
+    ],
+    [
+     "stalemate_offer_count_q",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.875,
+    0.125
+   ],
+   "utez": 6.0,
+   "pokritje": [
+    6,
+    0
+   ]
+  },
+  {
+   "R": 95,
+   "besedilo": "IF razlicen_mehanizem_remija_it2==da AND jaccard_idea<=0.0980392 AND jaccard_idea>=0.0377358 THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija_it2",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0980392
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.0377358
+    ]
+   ],
+   "verjetnosti": [
+    0.125,
+    0.875
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    2,
+    20
+   ]
+  },
+  {
+   "R": 96,
+   "besedilo": "IF poravnava_L1<=0.291667 AND sacrifices_by_solver_razlika>=2.0 AND ends_in_mate_q>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "ends_in_mate_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.125,
+    0.875
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    1,
+    13
+   ]
+  },
+  {
+   "R": 97,
+   "besedilo": "IF razlicen_mehanizem_remija==da AND jaccard_static_positions<=0.0114943 THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_static_positions",
+     "<=",
+     0.0114943
+    ]
+   ],
+   "verjetnosti": [
+    0.125,
+    0.875
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    1,
+    13
+   ]
+  },
+  {
+   "R": 98,
+   "besedilo": "IF poravnava_L1<=0.291667 AND main_line_ends_in_repetition_vsaj_en==da AND quiet_battery_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "main_line_ends_in_repetition_vsaj_en",
+     "==",
+     "da"
+    ],
+    [
+     "quiet_battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.125,
+    0.875
+   ],
+   "utez": 6.0,
+   "pokritje": [
+    0,
+    6
+   ]
+  },
+  {
+   "R": 99,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_dynamic_solution>=0.112903 AND stalemate_happens_vsaj_en==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_dynamic_solution",
+     ">=",
+     0.112903
+    ],
+    [
+     "stalemate_happens_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.13114754098360656,
+    0.8688524590163934
+   ],
+   "utez": 59.0,
+   "pokritje": [
+    7,
+    52
+   ]
+  },
+  {
+   "R": 100,
+   "besedilo": "IF final_outcome_type_enako==da AND quiet_battery_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "quiet_battery_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8571428571428571,
+    0.14285714285714285
+   ],
+   "utez": 5.0,
+   "pokritje": [
+    5,
+    0
+   ]
+  },
+  {
+   "R": 101,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND lone_queen_phase_plies_razlika>=10.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     10.0
+    ]
+   ],
+   "verjetnosti": [
+    0.8571428571428571,
+    0.14285714285714285
+   ],
+   "utez": 5.0,
+   "pokritje": [
+    5,
+    0
+   ]
+  },
+  {
+   "R": 102,
+   "besedilo": "IF jaccard_static_pawns>=0.230769 AND mocnejse_figure_branilca_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_static_pawns",
+     ">=",
+     0.230769
+    ],
+    [
+     "mocnejse_figure_branilca_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8571428571428571,
+    0.14285714285714285
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    11,
+    1
+   ]
+  },
+  {
+   "R": 103,
+   "besedilo": "IF razlicen_mehanizem_remija_it2==da AND jaccard_static_positions<=0.0114943 AND jaccard_dynamic_general<=0.4 THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija_it2",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_static_positions",
+     "<=",
+     0.0114943
+    ],
+    [
+     "jaccard_dynamic_general",
+     "<=",
+     0.4
+    ]
+   ],
+   "verjetnosti": [
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    1,
+    11
+   ]
+  },
+  {
+   "R": 104,
+   "besedilo": "IF poravnava_L1<=0.291667 AND sacrifices_by_solver_razlika>=2.0 AND n_plies_min>=19.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "n_plies_min",
+     ">=",
+     19.0
+    ]
+   ],
+   "verjetnosti": [
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    1,
+    11
+   ]
+  },
+  {
+   "R": 105,
+   "besedilo": "IF jaccard_idea<=0.119048 AND desperado_offers_c>=2.0 AND desperado_piece_enako==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "desperado_offers_c",
+     ">=",
+     2.0
+    ],
+    [
+     "desperado_piece_enako",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    1,
+    11
+   ]
+  },
+  {
+   "R": 106,
+   "besedilo": "IF poravnava_L1<=0.291667 AND mat_dva_skakaca_samo_ena==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "mat_dva_skakaca_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "utez": 5.0,
+   "pokritje": [
+    0,
+    5
+   ]
+  },
+  {
+   "R": 107,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND battery_oba==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "battery_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "utez": 5.0,
+   "pokritje": [
+    0,
+    5
+   ]
+  },
+  {
+   "R": 108,
+   "besedilo": "IF poravnava_L1<=0.291667 AND main_line_ends_in_repetition_vsaj_en==da AND n_plies_q>=24.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "main_line_ends_in_repetition_vsaj_en",
+     "==",
+     "da"
+    ],
+    [
+     "n_plies_q",
+     ">=",
+     24.0
+    ]
+   ],
+   "verjetnosti": [
+    0.14285714285714285,
+    0.8571428571428571
+   ],
+   "utez": 5.0,
+   "pokritje": [
+    0,
+    5
+   ]
+  },
+  {
+   "R": 109,
+   "besedilo": "IF jaccard_idea>=0.119048 AND quiet_sacrifice_piece_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     ">=",
+     0.119048
+    ],
+    [
+     "quiet_sacrifice_piece_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8461538461538461,
+    0.15384615384615385
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    10,
+    1
+   ]
+  },
+  {
+   "R": 110,
+   "besedilo": "IF final_outcome_type_enako==ne AND podpromocija_samo_ena==da AND desperado_piece_enako==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "desperado_piece_enako",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.15555555555555556,
+    0.8444444444444444
+   ],
+   "utez": 43.0,
+   "pokritje": [
+    6,
+    37
+   ]
+  },
+  {
+   "R": 111,
+   "besedilo": "IF poravnava_L1>=0.291667 AND desperado_offers_q>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "desperado_offers_q",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.8333333333333334,
+    0.16666666666666666
+   ],
+   "utez": 4.0,
+   "pokritje": [
+    4,
+    0
+   ]
+  },
+  {
+   "R": 112,
+   "besedilo": "IF po_ena_figura_oba==da AND istobarvna_lovca_samo_ena==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "po_ena_figura_oba",
+     "==",
+     "da"
+    ],
+    [
+     "istobarvna_lovca_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8333333333333334,
+    0.16666666666666666
+   ],
+   "utez": 4.0,
+   "pokritje": [
+    4,
+    0
+   ]
+  },
+  {
+   "R": 113,
+   "besedilo": "IF poravnava_L1>=0.291667 AND mating_piece_type_q==T THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "mating_piece_type_q",
+     "==",
+     "T"
+    ]
+   ],
+   "verjetnosti": [
+    0.8333333333333334,
+    0.16666666666666666
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    9,
+    1
+   ]
+  },
+  {
+   "R": 114,
+   "besedilo": "IF podpromocija_samo_ena==ne AND poravnava_L1>=0.28125 AND n_plies_min>=23.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "n_plies_min",
+     ">=",
+     23.0
+    ]
+   ],
+   "verjetnosti": [
+    0.8333333333333334,
+    0.16666666666666666
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    19,
+    3
+   ]
+  },
+  {
+   "R": 115,
+   "besedilo": "IF poravnava_L1<=0.291667 AND main_line_ends_in_repetition_vsaj_en==da AND poravnava_L1<=0.257143 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "main_line_ends_in_repetition_vsaj_en",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     "<=",
+     0.257143
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 28.0,
+   "pokritje": [
+    4,
+    24
+   ]
+  },
+  {
+   "R": 116,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND jaccard_dynamic_solution<=0.135135 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "jaccard_dynamic_solution",
+     "<=",
+     0.135135
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    1,
+    9
+   ]
+  },
+  {
+   "R": 117,
+   "besedilo": "IF n_plies_razlika>=21.0 AND n_plies_razlika<=26.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "n_plies_razlika",
+     ">=",
+     21.0
+    ],
+    [
+     "n_plies_razlika",
+     "<=",
+     26.0
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    1,
+    9
+   ]
+  },
+  {
+   "R": 118,
+   "besedilo": "IF poravnava_L1<=0.291667 AND main_line_ends_in_repetition_vsaj_en==da AND battery_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "main_line_ends_in_repetition_vsaj_en",
+     "==",
+     "da"
+    ],
+    [
+     "battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    1,
+    9
+   ]
+  },
+  {
+   "R": 119,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND stalemate_offer_count_razlika>=3.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "stalemate_offer_count_razlika",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 4.0,
+   "pokritje": [
+    0,
+    4
+   ]
+  },
+  {
+   "R": 120,
+   "besedilo": "IF razlicen_cilj==da AND istobarvna_lovca_samo_ena==da THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_cilj",
+     "==",
+     "da"
+    ],
+    [
+     "istobarvna_lovca_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 4.0,
+   "pokritje": [
+    0,
+    4
+   ]
+  },
+  {
+   "R": 121,
+   "besedilo": "IF n_plies_razlika>=21.0 AND battery_q>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "n_plies_razlika",
+     ">=",
+     21.0
+    ],
+    [
+     "battery_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 4.0,
+   "pokritje": [
+    0,
+    4
+   ]
+  },
+  {
+   "R": 122,
+   "besedilo": "IF razlicen_mehanizem_remija==da AND podpromocija_samo_ena==da THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicen_mehanizem_remija",
+     "==",
+     "da"
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.16666666666666666,
+    0.8333333333333334
+   ],
+   "utez": 4.0,
+   "pokritje": [
+    0,
+    4
+   ]
+  },
+  {
+   "R": 123,
+   "besedilo": "IF poravnava_L1<=0.291667 AND sacrifices_by_solver_razlika>=2.0 AND jaccard_static_positions<=0.0229885 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ],
+    [
+     "jaccard_static_positions",
+     "<=",
+     0.0229885
+    ]
+   ],
+   "verjetnosti": [
+    0.17142857142857143,
+    0.8285714285714286
+   ],
+   "utez": 33.0,
+   "pokritje": [
+    5,
+    28
+   ]
+  },
+  {
+   "R": 124,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND poravnava_L1>=0.413793 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.413793
+    ]
+   ],
+   "verjetnosti": [
+    0.8253968253968254,
+    0.1746031746031746
+   ],
+   "utez": 61.0,
+   "pokritje": [
+    51,
+    10
+   ]
+  },
+  {
+   "R": 125,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND n_plies_c>=31.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "n_plies_c",
+     ">=",
+     31.0
+    ]
+   ],
+   "verjetnosti": [
+    0.17647058823529413,
+    0.8235294117647058
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    2,
+    13
+   ]
+  },
+  {
+   "R": 126,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND jaccard_idea>=0.0294118 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "jaccard_idea",
+     ">=",
+     0.0294118
+    ]
+   ],
+   "verjetnosti": [
+    0.18518518518518517,
+    0.8148148148148148
+   ],
+   "utez": 25.0,
+   "pokritje": [
+    4,
+    21
+   ]
+  },
+  {
+   "R": 127,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND promo_defender_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "promo_defender_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8125,
+    0.1875
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    12,
+    2
+   ]
+  },
+  {
+   "R": 128,
+   "besedilo": "IF mat_s_samoblokado_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "mat_s_samoblokado_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8,
+    0.2
+   ],
+   "utez": 3.0,
+   "pokritje": [
+    3,
+    0
+   ]
+  },
+  {
+   "R": 129,
+   "besedilo": "IF cilj_promocija_oba==da AND po_ena_figura_oba==da AND mocnejse_figure_branilca_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "cilj_promocija_oba",
+     "==",
+     "da"
+    ],
+    [
+     "po_ena_figura_oba",
+     "==",
+     "da"
+    ],
+    [
+     "mocnejse_figure_branilca_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8,
+    0.2
+   ],
+   "utez": 3.0,
+   "pokritje": [
+    3,
+    0
+   ]
+  },
+  {
+   "R": 130,
+   "besedilo": "IF po_ena_figura_oba==da AND lone_queen_phase_plies_razlika>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "po_ena_figura_oba",
+     "==",
+     "da"
+    ],
+    [
+     "lone_queen_phase_plies_razlika",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.8,
+    0.2
+   ],
+   "utez": 3.0,
+   "pokritje": [
+    3,
+    0
+   ]
+  },
+  {
+   "R": 131,
+   "besedilo": "IF poravnava_L1>=0.291667 AND quiet_battery_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "quiet_battery_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.8,
+    0.2
+   ],
+   "utez": 8.0,
+   "pokritje": [
+    7,
+    1
+   ]
+  },
+  {
+   "R": 132,
+   "besedilo": "IF poravnava_L1<=0.291667 AND lone_queen_phase_plies_min>=5.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "lone_queen_phase_plies_min",
+     ">=",
+     5.0
+    ]
+   ],
+   "verjetnosti": [
+    0.2,
+    0.8
+   ],
+   "utez": 3.0,
+   "pokritje": [
+    0,
+    3
+   ]
+  },
+  {
+   "R": 133,
+   "besedilo": "IF vec_podpromocij_samo_ena==da AND mat_dva_skakaca_samo_ena==da AND mat_samo_skakaci_ne_oba==da THEN razred=različno",
+   "pogoji": [
+    [
+     "vec_podpromocij_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "mat_dva_skakaca_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "mat_samo_skakaci_ne_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.2,
+    0.8
+   ],
+   "utez": 3.0,
+   "pokritje": [
+    0,
+    3
+   ]
+  },
+  {
+   "R": 134,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND battery_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "battery_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.2037037037037037,
+    0.7962962962962963
+   ],
+   "utez": 52.0,
+   "pokritje": [
+    10,
+    42
+   ]
+  },
+  {
+   "R": 135,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND promo_defender_q==Q THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "promo_defender_q",
+     "==",
+     "Q"
+    ]
+   ],
+   "verjetnosti": [
+    0.7916666666666666,
+    0.20833333333333334
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    18,
+    4
+   ]
+  },
+  {
+   "R": 136,
+   "besedilo": "IF poravnava_L1>=0.291667 AND sacrifices_by_solver_razlika>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     ">=",
+     0.291667
+    ],
+    [
+     "sacrifices_by_solver_razlika",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.7916666666666666,
+    0.20833333333333334
+   ],
+   "utez": 22.0,
+   "pokritje": [
+    18,
+    4
+   ]
+  },
+  {
+   "R": 137,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND sacrifices_by_solver_min>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "sacrifices_by_solver_min",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.7894736842105263,
+    0.21052631578947367
+   ],
+   "utez": 36.0,
+   "pokritje": [
+    29,
+    7
+   ]
+  },
+  {
+   "R": 138,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND n_plies_q>=20.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "n_plies_q",
+     ">=",
+     20.0
+    ]
+   ],
+   "verjetnosti": [
+    0.7884615384615384,
+    0.21153846153846154
+   ],
+   "utez": 50.0,
+   "pokritje": [
+    40,
+    10
+   ]
+  },
+  {
+   "R": 139,
+   "besedilo": "IF jaccard_idea<=0.119048 AND attacker_piece_set_enako==da AND ends_in_mate_vsaj_en==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ],
+    [
+     "ends_in_mate_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.21212121212121213,
+    0.7878787878787878
+   ],
+   "utez": 31.0,
+   "pokritje": [
+    6,
+    25
+   ]
+  },
+  {
+   "R": 140,
+   "besedilo": "IF final_outcome_type_enako==ne AND jaccard_dynamic_tactics>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_dynamic_tactics",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.21428571428571427,
+    0.7857142857142857
+   ],
+   "utez": 12.0,
+   "pokritje": [
+    2,
+    10
+   ]
+  },
+  {
+   "R": 141,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND razlicen_mehanizem_remija==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "razlicen_mehanizem_remija",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.7819548872180451,
+    0.21804511278195488
+   ],
+   "utez": 131.0,
+   "pokritje": [
+    103,
+    28
+   ]
+  },
+  {
+   "R": 142,
+   "besedilo": "IF final_outcome_type_enako==da AND poravnava_L1>=0.28125 AND jaccard_dynamic_general>=0.333333 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "jaccard_dynamic_general",
+     ">=",
+     0.333333
+    ]
+   ],
+   "verjetnosti": [
+    0.7777777777777778,
+    0.2222222222222222
+   ],
+   "utez": 106.0,
+   "pokritje": [
+    83,
+    23
+   ]
+  },
+  {
+   "R": 143,
+   "besedilo": "IF final_outcome_type_enako==da AND sacrifices_by_solver_min>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "sacrifices_by_solver_min",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.7692307692307693,
+    0.23076923076923078
+   ],
+   "utez": 11.0,
+   "pokritje": [
+    9,
+    2
+   ]
+  },
+  {
+   "R": 144,
+   "besedilo": "IF podpromocija_samo_ena==ne AND poravnava_L1>=0.28125 AND sacrifices_by_solver_min>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "sacrifices_by_solver_min",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.7560975609756098,
+    0.24390243902439024
+   ],
+   "utez": 39.0,
+   "pokritje": [
+    30,
+    9
+   ]
+  },
+  {
+   "R": 145,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND ends_in_mate_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "ends_in_mate_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.2463768115942029,
+    0.7536231884057971
+   ],
+   "utez": 67.0,
+   "pokritje": [
+    16,
+    51
+   ]
+  },
+  {
+   "R": 146,
+   "besedilo": "IF sacrifices_by_solver_min>=3.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "sacrifices_by_solver_min",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.75,
+    0.25
+   ],
+   "utez": 2.0,
+   "pokritje": [
+    2,
+    0
+   ]
+  },
+  {
+   "R": 147,
+   "besedilo": "IF final_outcome_type_enako==da AND promo_attacker_q==QQ THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "promo_attacker_q",
+     "==",
+     "QQ"
+    ]
+   ],
+   "verjetnosti": [
+    0.75,
+    0.25
+   ],
+   "utez": 2.0,
+   "pokritje": [
+    2,
+    0
+   ]
+  },
+  {
+   "R": 148,
+   "besedilo": "IF podpromocija_samo_ena==ne AND poravnava_L1>=0.28125 AND battery_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "poravnava_L1",
+     ">=",
+     0.28125
+    ],
+    [
+     "battery_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.75,
+    0.25
+   ],
+   "utez": 18.0,
+   "pokritje": [
+    14,
+    4
+   ]
+  },
+  {
+   "R": 149,
+   "besedilo": "IF jaccard_idea<=0.119048 AND promo_defender_enako==da THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "promo_defender_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.25,
+    0.75
+   ],
+   "utez": 18.0,
+   "pokritje": [
+    4,
+    14
+   ]
+  },
+  {
+   "R": 150,
+   "besedilo": "IF poravnava_L1<=0.291667 AND lone_queen_phase_plies_q>=7.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "lone_queen_phase_plies_q",
+     ">=",
+     7.0
+    ]
+   ],
+   "verjetnosti": [
+    0.25,
+    0.75
+   ],
+   "utez": 10.0,
+   "pokritje": [
+    2,
+    8
+   ]
+  },
+  {
+   "R": 151,
+   "besedilo": "IF desperado_trdnjava_samo_ena==da AND razlicen_mehanizem_remija_it2==da THEN razred=različno",
+   "pogoji": [
+    [
+     "desperado_trdnjava_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "razlicen_mehanizem_remija_it2",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.25,
+    0.75
+   ],
+   "utez": 2.0,
+   "pokritje": [
+    0,
+    2
+   ]
+  },
+  {
+   "R": 152,
+   "besedilo": "IF poravnava_L1<=0.291667 AND stalemate_offer_count_razlika>=3.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "stalemate_offer_count_razlika",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.2608695652173913,
+    0.7391304347826086
+   ],
+   "utez": 21.0,
+   "pokritje": [
+    5,
+    16
+   ]
+  },
+  {
+   "R": 153,
+   "besedilo": "IF podpromocija_samo_ena==da AND ends_in_mate_oba==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "da"
+    ],
+    [
+     "ends_in_mate_oba",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.26136363636363635,
+    0.7386363636363636
+   ],
+   "utez": 86.0,
+   "pokritje": [
+    22,
+    64
+   ]
+  },
+  {
+   "R": 154,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND stalemate_happens_vsaj_en==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "stalemate_happens_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.2621359223300971,
+    0.7378640776699029
+   ],
+   "utez": 101.0,
+   "pokritje": [
+    26,
+    75
+   ]
+  },
+  {
+   "R": 155,
+   "besedilo": "IF poravnava_L1<=0.291667 AND razlicen_kraj_mata==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "razlicen_kraj_mata",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.2631578947368421,
+    0.7368421052631579
+   ],
+   "utez": 17.0,
+   "pokritje": [
+    4,
+    13
+   ]
+  },
+  {
+   "R": 156,
+   "besedilo": "IF poravnava_L1<=0.291667 AND n_plies_min>=19.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "n_plies_min",
+     ">=",
+     19.0
+    ]
+   ],
+   "verjetnosti": [
+    0.2653061224489796,
+    0.7346938775510204
+   ],
+   "utez": 47.0,
+   "pokritje": [
+    12,
+    35
+   ]
+  },
+  {
+   "R": 157,
+   "besedilo": "IF quiet_battery_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "quiet_battery_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.7333333333333333,
+    0.26666666666666666
+   ],
+   "utez": 13.0,
+   "pokritje": [
+    10,
+    3
+   ]
+  },
+  {
+   "R": 158,
+   "besedilo": "IF poravnava_L1<=0.291667 AND attacker_piece_set_enako==da THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "attacker_piece_set_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.27450980392156865,
+    0.7254901960784313
+   ],
+   "utez": 49.0,
+   "pokritje": [
+    13,
+    36
+   ]
+  },
+  {
+   "R": 159,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_idea<=0.0384615 AND promo_attacker_q==- THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0384615
+    ],
+    [
+     "promo_attacker_q",
+     "==",
+     "-"
+    ]
+   ],
+   "verjetnosti": [
+    0.275,
+    0.725
+   ],
+   "utez": 78.0,
+   "pokritje": [
+    21,
+    57
+   ]
+  },
+  {
+   "R": 160,
+   "besedilo": "IF podpromocija_samo_ena==ne AND final_outcome_type_q==promocija THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "final_outcome_type_q",
+     "==",
+     "promocija"
+    ]
+   ],
+   "verjetnosti": [
+    0.7222222222222222,
+    0.2777777777777778
+   ],
+   "utez": 16.0,
+   "pokritje": [
+    12,
+    4
+   ]
+  },
+  {
+   "R": 161,
+   "besedilo": "IF final_outcome_type_enako==ne AND jaccard_dynamic_general<=0.285714 THEN razred=različno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_dynamic_general",
+     "<=",
+     0.285714
+    ]
+   ],
+   "verjetnosti": [
+    0.2807017543859649,
+    0.7192982456140351
+   ],
+   "utez": 55.0,
+   "pokritje": [
+    15,
+    40
+   ]
+  },
+  {
+   "R": 162,
+   "besedilo": "IF poravnava_L1<=0.291667 AND jaccard_dynamic_general<=0.428571 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "jaccard_dynamic_general",
+     "<=",
+     0.428571
+    ]
+   ],
+   "verjetnosti": [
+    0.29591836734693877,
+    0.7040816326530612
+   ],
+   "utez": 96.0,
+   "pokritje": [
+    28,
+    68
+   ]
+  },
+  {
+   "R": 163,
+   "besedilo": "IF final_outcome_type_enako==da AND battery_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "battery_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.6956521739130435,
+    0.30434782608695654
+   ],
+   "utez": 21.0,
+   "pokritje": [
+    15,
+    6
+   ]
+  },
+  {
+   "R": 164,
+   "besedilo": "IF podpromocija_samo_ena==ne AND cilj_promocija_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "cilj_promocija_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.6875,
+    0.3125
+   ],
+   "utez": 14.0,
+   "pokritje": [
+    10,
+    4
+   ]
+  },
+  {
+   "R": 165,
+   "besedilo": "IF final_outcome_type_enako==da AND defender_piece_set_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.6785714285714286,
+    0.32142857142857145
+   ],
+   "utez": 82.0,
+   "pokritje": [
+    56,
+    26
+   ]
+  },
+  {
+   "R": 166,
+   "besedilo": "IF final_outcome_type_enako==ne AND desperado_piece_enako==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "desperado_piece_enako",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.33093525179856115,
+    0.6690647482014388
+   ],
+   "utez": 137.0,
+   "pokritje": [
+    45,
+    92
+   ]
+  },
+  {
+   "R": 167,
+   "besedilo": "IF final_outcome_type_enako==da AND stalemate_offer_count_q>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "stalemate_offer_count_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.6666666666666666,
+    0.3333333333333333
+   ],
+   "utez": 31.0,
+   "pokritje": [
+    21,
+    10
+   ]
+  },
+  {
+   "R": 168,
+   "besedilo": "IF poravnava_L1<=0.291667 AND ends_in_queen_ending_q>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "ends_in_queen_ending_q",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.3333333333333333,
+    0.6666666666666666
+   ],
+   "utez": 7.0,
+   "pokritje": [
+    2,
+    5
+   ]
+  },
+  {
+   "R": 169,
+   "besedilo": "IF final_outcome_type_enako==ne AND jaccard_static_positions<=0.0357143 THEN razred=različno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_static_positions",
+     "<=",
+     0.0357143
+    ]
+   ],
+   "verjetnosti": [
+    0.33540372670807456,
+    0.6645962732919255
+   ],
+   "utez": 159.0,
+   "pokritje": [
+    53,
+    106
+   ]
+  },
+  {
+   "R": 170,
+   "besedilo": "IF jaccard_idea<=0.119048 AND jaccard_dynamic_general<=0.428571 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "jaccard_dynamic_general",
+     "<=",
+     0.428571
+    ]
+   ],
+   "verjetnosti": [
+    0.33613445378151263,
+    0.6638655462184874
+   ],
+   "utez": 117.0,
+   "pokritje": [
+    39,
+    78
+   ]
+  },
+  {
+   "R": 171,
+   "besedilo": "IF poravnava_L1<=0.291667 AND jaccard_idea<=0.0857143 THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "jaccard_idea",
+     "<=",
+     0.0857143
+    ]
+   ],
+   "verjetnosti": [
+    0.33640552995391704,
+    0.663594470046083
+   ],
+   "utez": 215.0,
+   "pokritje": [
+    72,
+    143
+   ]
+  },
+  {
+   "R": 172,
+   "besedilo": "IF razlicno_stevilo_kmetov==da AND trdnjava_proti_dami_ne_oba==da THEN razred=različno",
+   "pogoji": [
+    [
+     "razlicno_stevilo_kmetov",
+     "==",
+     "da"
+    ],
+    [
+     "trdnjava_proti_dami_ne_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.3333333333333333,
+    0.6666666666666666
+   ],
+   "utez": 1.0,
+   "pokritje": [
+    0,
+    1
+   ]
+  },
+  {
+   "R": 173,
+   "besedilo": "IF final_outcome_type_enako==da AND sacrifices_by_solver_q>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "sacrifices_by_solver_q",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.6595744680851063,
+    0.3404255319148936
+   ],
+   "utez": 45.0,
+   "pokritje": [
+    30,
+    15
+   ]
+  },
+  {
+   "R": 174,
+   "besedilo": "IF jaccard_idea<=0.119048 AND lone_queen_phase_plies_q>=3.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_idea",
+     "<=",
+     0.119048
+    ],
+    [
+     "lone_queen_phase_plies_q",
+     ">=",
+     3.0
+    ]
+   ],
+   "verjetnosti": [
+    0.34146341463414637,
+    0.6585365853658537
+   ],
+   "utez": 39.0,
+   "pokritje": [
+    13,
+    26
+   ]
+  },
+  {
+   "R": 175,
+   "besedilo": "IF final_outcome_type_enako==da AND promo_defender_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "promo_defender_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.6538461538461539,
+    0.34615384615384615
+   ],
+   "utez": 24.0,
+   "pokritje": [
+    16,
+    8
+   ]
+  },
+  {
+   "R": 176,
+   "besedilo": "IF podpromocija_samo_ena==ne AND promo_attacker_q!=- THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "promo_attacker_q",
+     "!=",
+     "-"
+    ]
+   ],
+   "verjetnosti": [
+    0.6504854368932039,
+    0.34951456310679613
+   ],
+   "utez": 101.0,
+   "pokritje": [
+    66,
+    35
+   ]
+  },
+  {
+   "R": 177,
+   "besedilo": "IF podpromocija_samo_ena==ne AND mocnejse_figure_branilca_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "mocnejse_figure_branilca_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.65,
+    0.35
+   ],
+   "utez": 58.0,
+   "pokritje": [
+    38,
+    20
+   ]
+  },
+  {
+   "R": 178,
+   "besedilo": "IF podpromocija_samo_ena==ne AND stalemated_king_in_corner_vsaj_en==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "stalemated_king_in_corner_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.6470588235294118,
+    0.35294117647058826
+   ],
+   "utez": 15.0,
+   "pokritje": [
+    10,
+    5
+   ]
+  },
+  {
+   "R": 179,
+   "besedilo": "IF final_outcome_type_enako==da AND quiet_sacrifices_q>=2.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "quiet_sacrifices_q",
+     ">=",
+     2.0
+    ]
+   ],
+   "verjetnosti": [
+    0.6470588235294118,
+    0.35294117647058826
+   ],
+   "utez": 49.0,
+   "pokritje": [
+    32,
+    17
+   ]
+  },
+  {
+   "R": 180,
+   "besedilo": "IF poravnava_L1<=0.291667 AND underpromotion_oba==ne THEN razred=različno",
+   "pogoji": [
+    [
+     "poravnava_L1",
+     "<=",
+     0.291667
+    ],
+    [
+     "underpromotion_oba",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.3533834586466165,
+    0.6466165413533834
+   ],
+   "utez": 264.0,
+   "pokritje": [
+    93,
+    171
+   ]
+  },
+  {
+   "R": 181,
+   "besedilo": "IF final_outcome_type_enako==da AND podpromocija_samo_ena==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "final_outcome_type_enako",
+     "==",
+     "da"
+    ],
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.6291666666666667,
+    0.37083333333333335
+   ],
+   "utez": 238.0,
+   "pokritje": [
+    150,
+    88
+   ]
+  },
+  {
+   "R": 182,
+   "besedilo": "IF podpromocija_samo_ena==ne AND stalemate_offer_count_c>=1.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "stalemate_offer_count_c",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.625,
+    0.375
+   ],
+   "utez": 62.0,
+   "pokritje": [
+    39,
+    23
+   ]
+  },
+  {
+   "R": 183,
+   "besedilo": "IF podpromocija_samo_ena==ne AND defender_piece_set_enako==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "defender_piece_set_enako",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.6173913043478261,
+    0.3826086956521739
+   ],
+   "utez": 113.0,
+   "pokritje": [
+    70,
+    43
+   ]
+  },
+  {
+   "R": 184,
+   "besedilo": "IF n_plies_min>=24.0 THEN razred=podobno",
+   "pogoji": [
+    [
+     "n_plies_min",
+     ">=",
+     24.0
+    ]
+   ],
+   "verjetnosti": [
+    0.6,
+    0.4
+   ],
+   "utez": 23.0,
+   "pokritje": [
+    14,
+    9
+   ]
+  },
+  {
+   "R": 185,
+   "besedilo": "IF podpromocija_samo_ena==ne AND jaccard_dynamic_general>=0.285714 THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "jaccard_dynamic_general",
+     ">=",
+     0.285714
+    ]
+   ],
+   "verjetnosti": [
+    0.5958904109589042,
+    0.4041095890410959
+   ],
+   "utez": 290.0,
+   "pokritje": [
+    173,
+    117
+   ]
+  },
+  {
+   "R": 186,
+   "besedilo": "IF podpromocija_samo_ena==ne AND final_outcome_type_q!=drugo THEN razred=podobno",
+   "pogoji": [
+    [
+     "podpromocija_samo_ena",
+     "==",
+     "ne"
+    ],
+    [
+     "final_outcome_type_q",
+     "!=",
+     "drugo"
+    ]
+   ],
+   "verjetnosti": [
+    0.5942028985507246,
+    0.4057971014492754
+   ],
+   "utez": 136.0,
+   "pokritje": [
+    81,
+    55
+   ]
+  },
+  {
+   "R": 187,
+   "besedilo": "IF quiet_sacrifices_razlika>=4.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "quiet_sacrifices_razlika",
+     ">=",
+     4.0
+    ]
+   ],
+   "verjetnosti": [
+    0.40540540540540543,
+    0.5945945945945946
+   ],
+   "utez": 35.0,
+   "pokritje": [
+    14,
+    21
+   ]
+  },
+  {
+   "R": 188,
+   "besedilo": "IF stalemate_offer_count_razlika>=1.0 THEN razred=različno",
+   "pogoji": [
+    [
+     "stalemate_offer_count_razlika",
+     ">=",
+     1.0
+    ]
+   ],
+   "verjetnosti": [
+    0.415929203539823,
+    0.584070796460177
+   ],
+   "utez": 111.0,
+   "pokritje": [
+    46,
+    65
+   ]
+  },
+  {
+   "R": 189,
+   "besedilo": "IF jaccard_dynamic_general<=0.285714 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_dynamic_general",
+     "<=",
+     0.285714
+    ]
+   ],
+   "verjetnosti": [
+    0.425,
+    0.575
+   ],
+   "utez": 118.0,
+   "pokritje": [
+    50,
+    68
+   ]
+  },
+  {
+   "R": 190,
+   "besedilo": "IF ends_in_mate_vsaj_en==da THEN razred=različno",
+   "pogoji": [
+    [
+     "ends_in_mate_vsaj_en",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.45614035087719296,
+    0.543859649122807
+   ],
+   "utez": 169.0,
+   "pokritje": [
+    77,
+    92
+   ]
+  },
+  {
+   "R": 191,
+   "besedilo": "IF jaccard_dynamic_solution<=0.395833 THEN razred=različno",
+   "pogoji": [
+    [
+     "jaccard_dynamic_solution",
+     "<=",
+     0.395833
+    ]
+   ],
+   "verjetnosti": [
+    0.4602409638554217,
+    0.5397590361445783
+   ],
+   "utez": 413.0,
+   "pokritje": [
+    190,
+    223
+   ]
+  },
+  {
+   "R": 192,
+   "besedilo": "IF mocnejse_figure_branilca_oba==da THEN razred=podobno",
+   "pogoji": [
+    [
+     "mocnejse_figure_branilca_oba",
+     "==",
+     "da"
+    ]
+   ],
+   "verjetnosti": [
+    0.5393258426966292,
+    0.4606741573033708
+   ],
+   "utez": 87.0,
+   "pokritje": [
+    47,
+    40
+   ]
+  },
+  {
+   "R": 193,
+   "besedilo": "IF ends_in_mate_vsaj_en==ne THEN razred=podobno",
+   "pogoji": [
+    [
+     "ends_in_mate_vsaj_en",
+     "==",
+     "ne"
+    ]
+   ],
+   "verjetnosti": [
+    0.5335463258785943,
+    0.46645367412140576
+   ],
+   "utez": 311.0,
+   "pokritje": [
+    166,
+    145
+   ]
+  }
+ ],
+ "privzeto": {
+  "besedilo": "IF battery_vsaj_en==ne THEN razred=podobno",
+  "verjetnosti": [
+   0.5224358974358975,
+   0.4775641025641026
+  ],
+  "pokritje": [
+   162,
+   148
+  ]
+ },
+ "stolpci_konceptov": {
+  "razlicen_mehanizem_remija": "razlicen_mehanizem_remija_v3",
+  "podpromocija_samo_ena": "podpromocija_samo_ena",
+  "desperado_trdnjava_samo_ena": "desperado_trdnjava_samo_ena_v1",
+  "razlicen_mehanizem_remija_it2": "razlicen_mehanizem_remija_v4",
+  "vec_podpromocij_samo_ena": "vec_podpromocij_samo_ena_v1",
+  "mat_dva_skakaca_samo_ena": "mat_dva_skakaca_samo_ena_v1",
+  "mat_samo_skakaci_ne_oba": "mat_samo_skakaci_ne_oba_v1",
+  "razlicen_mehanizem_remija_it4": "razlicen_mehanizem_remija_v7",
+  "razlicen_cilj": "razlicen_cilj_v1",
+  "istobarvna_lovca_samo_ena": "istobarvna_lovca_samo_ena_v1",
+  "mat_s_samoblokado_oba": "mat_s_samoblokado_oba_v1",
+  "cilj_promocija_oba": "cilj_promocija_oba_v1",
+  "po_ena_figura_oba": "po_ena_figura_oba_v1",
+  "mocnejse_figure_branilca_oba": "mocnejse_figure_branilca_oba_v1",
+  "patni_motiv_oba": "patni_motiv_oba_v1",
+  "patna_kletka_stiri_figure_oba": "patna_kletka_stiri_figure_oba_v1",
+  "enaka_vrsta_pata": "enaka_vrsta_pata_v1",
+  "enaka_vrsta_pata_a4": "enaka_vrsta_pata_v2",
+  "pat_na_robu_enako": "pat_na_robu_enako_v1",
+  "enaka_vrsta_pata_a5": "enaka_vrsta_pata_v3",
+  "enaka_vrsta_pata_a6": "enaka_vrsta_pata_v4",
+  "enaka_vrsta_pata_a7": "enaka_vrsta_pata_v5",
+  "enaka_vrsta_pata_a8": "enaka_vrsta_pata_v6",
+  "razlicen_kraj_mata": "razlicen_kraj_mata_v1",
+  "razlicen_kraj_mata_a1": "razlicen_kraj_mata_v2",
+  "tema_skakacev_ne_oba": "tema_skakacev_ne_oba_v1",
+  "mat_skakaca_s_samoblokado_ne_oba": "mat_skakaca_s_samoblokado_ne_oba_v1",
+  "razlicno_stevilo_kmetov": "razlicno_stevilo_kmetov_v1",
+  "trdnjava_proti_dami_ne_oba": "trdnjava_proti_dami_ne_oba_v1"
+ }
+}
