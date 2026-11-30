@@ -1,4 +1,4 @@
-# Recognising related chess endgame studies
+# Automatic recognition of related chess studies
 
 Code for the master's thesis *Avtomatsko prepoznavanje sorodnih šahovskih študij*
 (Jernej Ulčakar, Faculty of Computer and Information Science, University of Ljubljana, 2026;
